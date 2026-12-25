@@ -93,7 +93,7 @@ jobs:
       # Bundle targets come from tauri.conf.json (NSIS only). Its `createUpdaterArtifacts` makes the
       # build sign the installer (`.sig`); the action then uploads `latest.json` pointing at it, merging
       # in the entry the other Build's job wrote. No Windows code signing yet.
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
